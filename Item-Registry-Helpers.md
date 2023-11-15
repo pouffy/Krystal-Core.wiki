@@ -12,7 +12,6 @@ Example:
 
 Converts This:
 
-    java
     public static ItemEntry<SwordItem> aluminiumSword = REGISTRATE.item("aluminum_sword", p -> new SwordItem(AllToolTiers.ALUMINUM, 4, -2.4F, p))
                 .properties(p->p)
                 .model((ctx, p) -> p.withExistingParent(ctx.getName(), "item/handheld").texture("layer0", "item/aluminum_sword"))
