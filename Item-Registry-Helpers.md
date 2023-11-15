@@ -21,7 +21,8 @@ To This:
 
     public static final ItemEntry<SwordItem> aluminiumSword = sword("aluminum", AllToolTiers.ALUMINUM, 4, -2.4F);
 
-## Materials:
+## Materials
+
 - ingot: [material (String)]
 - nugget: [material (String)]
 - rawOre: [material (String)]
